@@ -1,0 +1,26 @@
+.section {
+  position: relative;
+  padding: clamp(90px, 12vw, 160px) 0;
+  overflow: hidden;
+  text-align: center;
+}
+
+.mark {
+  width: clamp(90px, 11vw, 150px);
+  margin: 0 auto 34px;
+  filter: drop-shadow(0 0 40px rgb(255 106 26 / 0.35));
+}
+
+.title {
+  margin: 0 auto 34px;
+  font-size: clamp(48px, 8.5vw, 120px);
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}

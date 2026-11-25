@@ -1,0 +1,143 @@
+.section {
+  overflow: clip;
+  background: var(--bg-2);
+  border-block: 1px solid var(--line);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: start;
+  gap: clamp(40px, 6vw, 88px);
+}
+
+.image {
+  position: relative;
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.image img {
+  object-fit: cover;
+  object-position: 42% center;
+}
+
+.layers {
+  display: grid;
+  gap: 10px;
+  margin-top: 36px;
+}
+
+.layer {
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: border-color 0.3s;
+}
+
+.layer[data-open] {
+  border-color: var(--accent-border);
+}
+
+.layerTrigger {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 18px 20px;
+  text-align: left;
+}
+
+.layerCode {
+  width: 28px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+
+.layerTitle {
+  flex: 1;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.plus {
+  position: relative;
+  flex: none;
+  width: 22px;
+  height: 22px;
+}
+
+.plus::before,
+.plus::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 1.5px;
+  background: var(--text);
+  transform: translate(-50%, -50%);
+  transition: transform 0.3s;
+}
+
+.plus::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.layer[data-open] .plus::after {
+  transform: translate(-50%, -50%);
+}
+
+.layerPanel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.4s var(--ease);
+}
+
+.layer[data-open] .layerPanel {
+  grid-template-rows: 1fr;
+}
+
+.layerPanel > div {
+  overflow: hidden;
+}
+
+.layerPanel p {
+  padding: 0 20px 20px 64px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.pricing {
+  margin-top: 24px;
+  padding: 18px 20px;
+  font-size: 15px;
+  background: var(--accent-tint);
+  border: 1px solid rgb(255 106 26 / 0.3);
+  border-radius: 12px;
+}
+
+.pricing b {
+  font-family: var(--font-display);
+  color: var(--accent);
+}
+
+@media (min-width: 1025px) {
+  .image {
+    position: sticky;
+    top: 96px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

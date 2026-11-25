@@ -1,0 +1,159 @@
+.card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 48px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e2e0da;
+  border-radius: var(--radius);
+}
+
+.cover {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 440px;
+  padding: 44px;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.cover::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  bottom: -60px;
+  width: 320px;
+  height: 320px;
+  background: url("../assets/images/exostride-mark.png") center / contain no-repeat;
+  opacity: 0.13;
+}
+
+.kind {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.title {
+  max-width: 10ch;
+  margin-top: 18px;
+  font-size: clamp(34px, 3.6vw, 50px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.byline {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.byline b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 16px;
+  color: var(--text);
+}
+
+.byline a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+
+.byline a:hover {
+  color: var(--accent);
+}
+
+.avatar {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+}
+
+.byline .axion {
+  display: block;
+  width: max-content;
+  margin-top: 12px;
+  text-decoration: none;
+  opacity: 0.9;
+  transition: opacity 0.2s;
+}
+
+.byline .axion:hover {
+  opacity: 1;
+}
+
+.axion img {
+  width: auto;
+  height: 26px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 44px;
+}
+
+.quote {
+  padding-left: 22px;
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  border-left: 3px solid var(--accent);
+}
+
+.takeaway {
+  margin-top: 24px;
+  font-size: 16px;
+  color: var(--muted-on-light);
+}
+
+.takeaway b {
+  color: var(--ink);
+}
+
+.meta {
+  margin-top: 24px;
+  font-size: 13px;
+  color: var(--subtle-on-light);
+}
+
+.read {
+  align-self: flex-start;
+  margin-top: 28px;
+}
+
+@media (max-width: 860px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .cover {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 560px) {
+  .cover,
+  .body {
+    padding: 28px;
+  }
+}
