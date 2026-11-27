@@ -54,9 +54,11 @@ export function InsightsSection() {
               <b>Key takeaway:</b> in exoskeletons, whoever owns the outcome data owns the customer.
             </p>
             <p className={styles.meta}>November 2026 · 8 min read · PDF</p>
-            <a href={site.pointOfViewHref} target="_blank" rel="noopener" className={`btn btn-dark ${styles.read}`}>
-              Read the paper <ArrowRightIcon />
-            </a>
+            <div className={styles.actions}>
+              <a href={site.whitePaperHref} target="_blank" rel="noopener" className="btn btn-dark">
+                Read the white paper <ArrowRightIcon />
+              </a>
+            </div>
           </div>
         </article>
       </div>

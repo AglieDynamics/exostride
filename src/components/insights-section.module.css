@@ -136,8 +136,10 @@
   color: var(--subtle-on-light);
 }
 
-.read {
-  align-self: flex-start;
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 28px;
 }
 
@@ -155,5 +157,10 @@
   .cover,
   .body {
     padding: 28px;
+  }
+
+  .actions :global(.btn) {
+    flex: 1 1 100%;
+    justify-content: center;
   }
 }
