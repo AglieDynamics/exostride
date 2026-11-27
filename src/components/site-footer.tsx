@@ -64,7 +64,7 @@ export function SiteFooter() {
             Specifications shown are preliminary design targets and may change before launch. ExoStride T-1000 is
             not a medical device. StrideMind is a trademark of ExoStride.
           </p>
-          <span>© 2026 ExoStride · www.exostride.ai</span>
+          <span>© 2026 ExoStride · {new URL(site.url).host}</span>
         </div>
       </div>
     </footer>

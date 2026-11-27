@@ -19,12 +19,12 @@ pnpm dev                     # http://localhost:3000
 
 ## Contact form
 
-The form posts to a Server Action (`src/lib/contact/actions.ts`) that validates with zod and sends the request through [Resend](https://resend.com). Partnership requests go to `partners@exostride.ai`; demo and reservation requests go to `sales@exostride.ai`. The visitor's address is set as `Reply-To`.
+The form posts to a Server Action (`src/lib/contact/actions.ts`) that validates with zod and sends the request through [Resend](https://resend.com). Partnership requests go to `partners@exostride.tech`; demo and reservation requests go to `sales@exostride.tech`. The visitor's address is set as `Reply-To`.
 
 | Variable | Value |
 | --- | --- |
 | `RESEND_API_KEY` | Resend API key with sending access |
-| `CONTACT_FROM_EMAIL` | Sender on a domain verified in Resend, e.g. `ExoStride Website <website@exostride.ai>` |
+| `CONTACT_FROM_EMAIL` | Sender on a domain verified in Resend, e.g. `ExoStride Website <website@exostride.tech>` |
 
 Without these, the form shows "We couldn't send your request just now…" with the email address to write to, and the server logs which variables are missing. A hidden honeypot field filters basic bots; there is no rate limiting yet.
 
@@ -47,4 +47,4 @@ Design tokens (colours, fonts, spacing) are CSS variables at the top of `src/app
 
 ## Deploy
 
-Any Node host works. On Vercel, import the repo with `web/` as the root directory and add the two environment variables. `metadataBase` and the sitemap use `https://www.exostride.ai` (`src/content/site.ts`).
+Any Node host works. The repo is linked to the Vercel project `exostride`: every push to `main` deploys to production and other branches get preview URLs. Add the two environment variables in the Vercel project settings. `metadataBase`, the sitemap and robots use `https://www.exostride.tech` (`src/content/site.ts`).
