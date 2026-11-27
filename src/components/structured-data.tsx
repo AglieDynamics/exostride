@@ -2,6 +2,7 @@ import driveUnitCloseup from "@/assets/images/drive-unit-closeup.jpg";
 import trailHiker from "@/assets/images/trail-hiker.jpg";
 import { faq } from "@/content/faq";
 import { site } from "@/content/site";
+import { teamMembers } from "@/content/team";
 
 const organizationId = `${site.url}/#org`;
 
@@ -23,6 +24,12 @@ const structuredData = [
       },
       { "@type": "ContactPoint", contactType: "partnerships", email: site.email.partners },
     ],
+    employee: teamMembers.map((member) => ({
+      "@type": "Person",
+      name: member.name,
+      jobTitle: member.role,
+      image: `${site.url}${member.photo.src}`,
+    })),
   },
   {
     "@context": "https://schema.org",

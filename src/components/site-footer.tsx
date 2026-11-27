@@ -24,6 +24,7 @@ const columns: readonly { heading: string; links: readonly NavLink[] }[] = [
     heading: "Company",
     links: [
       { label: "Insights", href: "#insights" },
+      { label: "Team", href: "#team" },
       { label: "White paper", href: site.whitePaperHref, opensInNewTab: true },
       { label: "AXION Technology Foundation", href: site.axionUrl, opensInNewTab: true },
       { label: "Contact", href: "#contact" },

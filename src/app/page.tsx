@@ -17,6 +17,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SpecsSection } from "@/components/specs-section";
 import { StructuredData } from "@/components/structured-data";
+import { TeamSection } from "@/components/team-section";
 import { TechnologySection } from "@/components/technology-section";
 
 export default function HomePage() {
@@ -38,6 +39,7 @@ export default function HomePage() {
         <RoadmapSection />
         <MarketsSection />
         <InsightsSection />
+        <TeamSection />
         <FaqSection />
         <ContactSection />
         <ClosingSection />

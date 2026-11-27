@@ -1,0 +1,194 @@
+.section {
+  background: var(--bg-2);
+  border-block: 1px solid var(--line);
+}
+
+/* ---------- AXION partnership callout ---------- */
+
+.partner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: 40px;
+  padding: 28px clamp(22px, 3vw, 36px);
+  /* AXION blue fading into ExoStride orange marks the partnership. */
+  background: linear-gradient(120deg, rgb(54 120 255 / 0.1), rgb(255 106 26 / 0.1));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.partnerLogo img {
+  width: 170px;
+  height: auto;
+}
+
+.partnerText p {
+  max-width: 620px;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.partnerText .partnerQuote {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--accent);
+}
+
+.partnerLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--accent);
+}
+
+.partnerLink svg {
+  width: 15px;
+  transition: transform 0.25s;
+}
+
+.partnerLink:hover svg {
+  transform: translateX(4px);
+}
+
+/* ---------- people ---------- */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px;
+  margin-top: 56px;
+}
+
+.person {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  height: 100%;
+  padding: 28px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 104px;
+}
+
+.photo {
+  flex: none;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  background: var(--bg-2);
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+}
+
+.name {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.role {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--accent);
+}
+
+.summary,
+.bio p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.bio {
+  margin-top: auto;
+}
+
+.bio summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.bio summary::-webkit-details-marker {
+  display: none;
+}
+
+.bio summary::after {
+  content: "+";
+  /* Empty alt text keeps screen readers from announcing "plus". */
+  content: "+" / "";
+  font-size: 20px;
+  line-height: 1;
+  transition: transform 0.25s var(--ease);
+}
+
+.bio[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.bio summary:focus-visible {
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.bio p {
+  margin-top: 8px;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .partner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .partnerLogo img {
+    width: 150px;
+  }
+}
+
+@media (max-width: 560px) {
+  .person {
+    padding: 22px;
+  }
+
+  .photo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .name {
+    font-size: 20px;
+  }
+}

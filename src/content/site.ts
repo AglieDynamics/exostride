@@ -29,6 +29,7 @@ export const primaryNav: readonly NavLink[] = [
   { label: "Technology", href: "#technology" },
   { label: "For Business", href: "#business" },
   { label: "Insights", href: "#insights" },
+  { label: "Team", href: "#team" },
   { label: "White paper", href: site.whitePaperHref, opensInNewTab: true },
   { label: "Contact", href: "#contact" },
 ];
