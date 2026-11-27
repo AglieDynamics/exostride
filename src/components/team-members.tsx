@@ -16,7 +16,8 @@ export function TeamMembers() {
           key={member.name}
           className={styles.person}
           data-reveal
-          data-reveal-delay={index || undefined}
+          // Stagger by column so each row of three fades in left to right.
+          data-reveal-delay={index % 3 || undefined}
         >
           <div className={styles.header}>
             <Image
@@ -40,7 +41,9 @@ export function TeamMembers() {
             <summary>
               Read full bio<span className="sr-only"> of {member.name}</span>
             </summary>
-            <p>{member.fullBio}</p>
+            {member.fullBio.map((paragraph, paragraphIndex) => (
+              <p key={paragraphIndex}>{paragraph}</p>
+            ))}
           </details>
         </article>
       ))}
