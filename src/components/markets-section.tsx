@@ -1,4 +1,3 @@
-import { site } from "@/content/site";
 import styles from "./markets-section.module.css";
 
 const marketStats = [
@@ -50,17 +49,6 @@ export function MarketsSection() {
             </li>
           ))}
         </ul>
-        <p className={styles.sources} data-reveal>
-          Market data:{" "}
-          <a href={site.marketSources.abi} target="_blank" rel="noopener">
-            ABI Research
-          </a>
-          ,{" "}
-          <a href={site.marketSources.mordor} target="_blank" rel="noopener">
-            Mordor Intelligence
-          </a>
-          .
-        </p>
       </div>
     </section>
   );

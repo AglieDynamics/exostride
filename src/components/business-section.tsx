@@ -1,6 +1,5 @@
 import Image from "next/image";
 import warehouseLift from "@/assets/images/warehouse-lift.jpg";
-import { site } from "@/content/site";
 import styles from "./business-section.module.css";
 
 const steps = [
@@ -70,13 +69,7 @@ export function BusinessSection() {
           />
           <div className={styles.chip}>
             <b>~85%</b>
-            <span>
-              of exoskeleton demand comes from industrial and commercial use (
-              <a href={site.marketSources.abi} target="_blank" rel="noopener">
-                ABI Research
-              </a>
-              )
-            </span>
+            <span>of exoskeleton demand comes from industrial and commercial use</span>
           </div>
         </div>
 

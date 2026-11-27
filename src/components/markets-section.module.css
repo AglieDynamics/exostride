@@ -73,21 +73,6 @@
   color: var(--muted);
 }
 
-.sources {
-  margin-top: 22px;
-  font-size: 13px;
-  color: var(--faint);
-}
-
-.sources a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.sources a:hover {
-  color: var(--text);
-}
-
 @media (max-width: 860px) {
   .stats,
   .regions {

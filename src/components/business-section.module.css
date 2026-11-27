@@ -43,11 +43,6 @@
   color: #d0d2d5;
 }
 
-.chip a {
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
 .steps {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

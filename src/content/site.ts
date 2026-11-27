@@ -12,10 +12,6 @@ export const site = {
   whitePaperHref: "/assets/ExoStride_Own_the_Outcome_White_Paper.pdf",
   pointOfViewHref: "/assets/AD_POV_Exoskeletons_Own_the_Intelligence.pdf",
   axionUrl: "https://axiontechnology.foundation/",
-  marketSources: {
-    abi: "https://www.abiresearch.com/news-resources/chart-data/exoskeleton-market-forecast-size-outlook",
-    mordor: "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
-  },
 } as const;
 
 export interface NavLink {
