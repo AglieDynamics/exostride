@@ -48,7 +48,8 @@ const structuredData = [
     description:
       "AI-powered hip exoskeleton with StrideMind gait sensing at 1,000 Hz, up to 18 N·m peak assist torque and up to 8 hours runtime (T-1000 Plus). Preliminary design targets.",
     additionalProperty: [
-      { "@type": "PropertyValue", name: "Weight", value: "2.0–2.2 kg" },
+      { "@type": "PropertyValue", name: "Net weight", value: "1.7 kg" },
+      { "@type": "PropertyValue", name: "Weight with battery", value: "2.0 kg (T-1000), 2.3 kg (T-1000 Plus)" },
       { "@type": "PropertyValue", name: "Peak assist torque", value: "13–18 N·m" },
       { "@type": "PropertyValue", name: "Runtime", value: "4–8 h" },
       { "@type": "PropertyValue", name: "Protection", value: "IP54" },

@@ -55,7 +55,7 @@ const features: readonly Feature[] = [
     title: "Steady on every step.",
     body: "When StrideMind detects a stumble or an unusual gait pattern, it eases assistance off within milliseconds so you stay in control. Downhill and stair modes reduce load on the knees.",
     facts: [
-      { value: "~13 kg", label: "perceived load relief" },
+      { value: "~13 kg", label: "perceived load relief (target)" },
       { value: "up to 18%", label: "energy saving (target)" },
       { value: "IP54", label: "rain and dust resistant" },
     ],

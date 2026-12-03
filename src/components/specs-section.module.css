@@ -50,6 +50,11 @@
   margin-top: 56px;
 }
 
+/* Grid items default to min-width: auto; let the spec column shrink so the comparison table can scroll. */
+.body > * {
+  min-width: 0;
+}
+
 .image {
   position: sticky;
   top: 96px;
@@ -61,6 +66,17 @@
 
 .image img {
   object-fit: cover;
+}
+
+.model {
+  margin-bottom: 14px;
+  font-size: 14px;
+  color: var(--muted-on-light);
+}
+
+.model b {
+  font-weight: 600;
+  color: var(--ink);
 }
 
 .highlights {
@@ -129,6 +145,50 @@
   color: var(--subtle-on-light);
 }
 
+.comparison {
+  margin-top: 28px;
+  overflow-x: auto;
+}
+
+.comparison table {
+  width: 100%;
+  font-size: 15px;
+  border-collapse: collapse;
+}
+
+.comparison caption {
+  margin-bottom: 10px;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.comparison th,
+.comparison td {
+  padding: 11px 12px 11px 0;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule-on-light);
+}
+
+.comparison thead th {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted-on-light);
+}
+
+.comparison tbody th {
+  font-weight: 500;
+  color: var(--muted-on-light);
+}
+
+.comparison td {
+  white-space: nowrap;
+}
+
 .cta {
   display: flex;
   flex-wrap: wrap;
@@ -176,5 +236,18 @@
 
   .highlights dd {
     font-size: 30px;
+  }
+
+  .comparison table {
+    font-size: 14px;
+  }
+
+  .comparison th,
+  .comparison td {
+    padding-right: 10px;
+  }
+
+  .comparison td {
+    white-space: normal;
   }
 }

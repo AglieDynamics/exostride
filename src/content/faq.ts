@@ -7,7 +7,7 @@ export const faq: readonly FaqEntry[] = [
   {
     question: "What is the difference between T-1000 and T-1000 Plus?",
     answer:
-      "The Plus adds a second battery for about 8 hours of use, raises peak torque from 13 to 18 N·m, and unlocks Sport mode. The standard T-1000 is lighter at 2.0 kg and suits daily walking and day hikes.",
+      "The Plus adds a second battery for about 8 hours of use, raises peak torque from 13 to 18 N·m, and unlocks Sport mode. The standard T-1000 is lighter, at 2.0 kg with its battery (both models weigh 1.7 kg net), and suits daily walking and day hikes.",
   },
   {
     question: "Who is ExoStride for?",

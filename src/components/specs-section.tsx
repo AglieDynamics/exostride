@@ -3,7 +3,15 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import driveUnit from "@/assets/images/drive-unit.jpg";
-import { modelDetailRows, modelOrder, sharedSpecRows, t1000Models, type ModelId } from "@/content/t1000";
+import {
+  comparisonRows,
+  modelDetailRows,
+  modelHighlightRows,
+  modelOrder,
+  sharedSpecRows,
+  t1000Models,
+  type ModelId,
+} from "@/content/t1000";
 import { ArrowRightIcon } from "./arrow-icon";
 import { ContactLink } from "./contact-intent";
 import styles from "./specs-section.module.css";
@@ -72,14 +80,17 @@ export function SpecsSection() {
             <Image src={driveUnit} alt="ExoStride T-1000 drive unit" fill sizes="(max-width: 1024px) 100vw, 880px" />
           </div>
           <div data-reveal data-reveal-delay="1">
+            <p className={styles.model} aria-live="polite">
+              Showing <b>{model.name}</b>
+            </p>
             {/* Keyed by model so the values fade in again on every switch. */}
             <dl key={modelId} className={styles.highlights}>
-              {model.highlights.map((highlight) => (
-                <div key={highlight.label}>
-                  <dt>{highlight.label}</dt>
+              {modelHighlightRows.map((row) => (
+                <div key={row.key}>
+                  <dt>{row.label}</dt>
                   <dd>
-                    {highlight.measure.value}
-                    <small>{highlight.measure.unit}</small>
+                    {model.measures[row.key].value}
+                    <small>{model.measures[row.key].unit}</small>
                   </dd>
                 </div>
               ))}
@@ -101,11 +112,36 @@ export function SpecsSection() {
               ))}
             </dl>
             <p className={styles.note}>Preliminary design targets. Final specifications will be confirmed at launch.</p>
+            <div className={styles.comparison}>
+              <table>
+                <caption>Both models at a glance</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Specification</th>
+                    {modelOrder.map((id) => (
+                      <th key={id} scope="col">
+                        {t1000Models[id].name}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {comparisonRows.map((row) => (
+                    <tr key={row.label}>
+                      <th scope="row">{row.label}</th>
+                      {modelOrder.map((id) => (
+                        <td key={id}>{row.valueFor(t1000Models[id])}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
             <div className={styles.cta}>
               <ContactLink intent="reserve" className="btn btn-dark">
                 Reserve yours <ArrowRightIcon />
               </ContactLink>
-              <span className={styles.price}>Pricing at launch</span>
+              <span className={styles.price}>Reserve now. Price announced at launch.</span>
             </div>
           </div>
         </div>

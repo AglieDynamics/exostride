@@ -6,10 +6,10 @@ import styles from "./hero.module.css";
 const posterSrc = "/media/hero-poster.jpg";
 
 const stats = [
-  { value: "1.7", unit: "kg", label: "Net weight" },
-  { value: "18", unit: "N·m", label: "Peak assist torque" },
-  { value: "8", unit: "h", label: "Runtime, T-1000 Plus" },
-  { value: "16", unit: "km/h", label: "Max assisted speed" },
+  { value: "1.7", unit: "kg", label: "Net weight, both models" },
+  { value: "13–18", unit: "N·m", label: "Peak assist torque" },
+  { value: "4–8", unit: "h", label: "Runtime per charge" },
+  { value: "11–16", unit: "km/h", label: "Max assisted speed" },
 ];
 
 export function Hero() {
