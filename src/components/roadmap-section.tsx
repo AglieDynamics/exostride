@@ -16,7 +16,7 @@ const phases = [
   {
     when: "Phase 3 · Month 30+",
     title: "ExoStride hardware",
-    body: "Niche devices designed in-house and built with a Shenzhen ODM partner, led by the T-1000 series.",
+    body: "Niche devices designed in-house and built with a contract ODM partner, led by the T-1000 series.",
     current: false,
   },
 ];
