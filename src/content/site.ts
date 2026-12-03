@@ -10,7 +10,6 @@ export const site = {
     partners: "partners@exostride.tech",
   },
   whitePaperHref: "/assets/ExoStride_Own_the_Outcome_White_Paper.pdf",
-  pointOfViewHref: "/assets/AD_POV_Exoskeletons_Own_the_Intelligence.pdf",
   axionUrl: "https://axiontechnology.foundation/",
 } as const;
 
