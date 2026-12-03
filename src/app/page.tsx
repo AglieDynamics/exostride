@@ -4,6 +4,7 @@ import { ClosingSection } from "@/components/closing-section";
 import { ContactIntentProvider } from "@/components/contact-intent";
 import { ContactSection } from "@/components/contact-section";
 import { ExoOsSection } from "@/components/exo-os-section";
+import { FactorySection } from "@/components/factory-section";
 import { FaqSection } from "@/components/faq-section";
 import { Hero } from "@/components/hero";
 import { InsightsSection } from "@/components/insights-section";
@@ -36,6 +37,7 @@ export default function HomePage() {
         <SpecsSection />
         <BusinessSection />
         <ExoOsSection />
+        <FactorySection />
         <RoadmapSection />
         <MarketsSection />
         <InsightsSection />

@@ -10,6 +10,7 @@ const columns: readonly { heading: string; links: readonly NavLink[] }[] = [
       { label: "T-1000 Series", href: "#t1000" },
       { label: "StrideMind AI", href: "#technology" },
       { label: "Exo OS", href: "#exo-os" },
+      { label: "Robotics Software Factory", href: "#factory" },
     ],
   },
   {

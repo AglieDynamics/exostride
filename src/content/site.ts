@@ -24,6 +24,7 @@ export const primaryNav: readonly NavLink[] = [
   { label: "T-1000", href: "#t1000" },
   { label: "Technology", href: "#technology" },
   { label: "For Business", href: "#business" },
+  { label: "Factory", href: "#factory" },
   { label: "Insights", href: "#insights" },
   { label: "Team", href: "#team" },
   { label: "White paper", href: site.whitePaperHref, opensInNewTab: true },

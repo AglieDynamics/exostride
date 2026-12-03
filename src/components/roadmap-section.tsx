@@ -35,7 +35,7 @@ export function RoadmapSection() {
         </h2>
         <p className="lead" data-reveal>
           Each phase funds and informs the next. The service business is how we learn what workers and
-          employers actually need.
+          employers actually need. The Robotics Software Factory runs underneath all three.
         </p>
         <div className={styles.road} data-reveal>
           <span className={styles.progress} aria-hidden="true" />
