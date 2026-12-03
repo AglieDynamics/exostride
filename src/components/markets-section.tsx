@@ -1,9 +1,21 @@
 import styles from "./markets-section.module.css";
 
+const sourceUrls = {
+  abi: "https://www.abiresearch.com/news-resources/chart-data/exoskeleton-market-forecast-size-outlook",
+  mordor: "https://www.mordorintelligence.com/industry-reports/exoskeleton-market",
+  marketsAndMarkets: "https://www.marketsandmarkets.com/Market-Reports/exoskeleton-market-40697797.html",
+};
+
 const marketStats = [
-  { value: "$2.0–2.35bn", label: "Projected global exoskeleton market by 2030–31" },
-  { value: "20–29%", label: "Forecast annual growth across leading analyst estimates" },
-  { value: "~85%", label: "Share of demand from industrial and commercial users" },
+  {
+    value: "$2.0–2.35bn",
+    label: "Projected global exoskeleton market by 2030–31 (ABI Research, Mordor Intelligence, MarketsandMarkets)",
+  },
+  {
+    value: "20–29%",
+    label: "Forecast annual growth across published analyst estimates (Mordor Intelligence, ABI Research)",
+  },
+  { value: "~85%", label: "Share of demand from industrial and commercial users (ABI Research)" },
 ];
 
 const regions = [
@@ -49,6 +61,25 @@ export function MarketsSection() {
             </li>
           ))}
         </ul>
+        <p className={styles.sources} data-reveal>
+          Sources. Market size and growth: published forecasts from{" "}
+          <a href={sourceUrls.abi} target="_blank" rel="noopener">
+            ABI Research
+          </a>
+          ,{" "}
+          <a href={sourceUrls.mordor} target="_blank" rel="noopener">
+            Mordor Intelligence
+          </a>{" "}
+          and{" "}
+          <a href={sourceUrls.marketsAndMarkets} target="_blank" rel="noopener">
+            MarketsandMarkets
+          </a>
+          ; the ranges reflect differences between their estimates. Industrial and commercial share (~85%):{" "}
+          <a href={sourceUrls.abi} target="_blank" rel="noopener">
+            ABI Research
+          </a>
+          .
+        </p>
       </div>
     </section>
   );
